@@ -1,0 +1,5 @@
+exercice
+
+```bash
+kubectl
+```
